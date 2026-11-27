@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zalo-ios"
+version = "1.0.0"
+description = "Zalo iOS"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pycryptodome>=3.19.0",
+    "cryptography>=41.0.0",
+    "requests>=2.31.0",
+]
+
+[tool.setuptools]
+packages = ["auth", "core", "device", "groups", "messaging", "protocol"]
+py-modules = ["client"]
