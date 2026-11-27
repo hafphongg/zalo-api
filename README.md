@@ -87,3 +87,10 @@ def handle_group_msg(msg: ZaloMessage) -> None:
 
 client.listen(auto_ack=True)
 ```
+
+---
+
+## 4. Giấy Phép & Miễn Trừ Trách Nhiệm (License & Disclaimer)
+
+- Dự án được phân phối dưới giấy phép **[MIT License](LICENSE)** (`Copyright (c) 2026 hafphongg`).
+- Thư viện được xây dựng cho mục đích nghiên cứu kỹ thuật và học tập giao thức tương thích hệ thống. Tác giả không chịu trách nhiệm đối với bất kỳ hành vi sử dụng sai mục đích hoặc vi phạm điều khoản dịch vụ của bên thứ ba.
